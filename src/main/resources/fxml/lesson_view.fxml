@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.languageapp.controller.LessonController" stylesheets="@style.css" styleClass="content-area">
+    <padding><Insets top="30" right="40" bottom="30" left="40"/></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="20">
+        <Button text="← Назад" onAction="#handleBack" styleClass="back-button"/>
+        <Label fx:id="lessonTitleLabel" styleClass="header-label"/>
+    </HBox>
+
+    <ScrollPane fitToWidth="true" styleClass="scroll-pane" VBox.vgrow="ALWAYS">
+        <VBox spacing="30">
+            <VBox spacing="10" styleClass="card">
+                <Label text="Опис теми" styleClass="card-title"/>
+                <Label fx:id="descriptionLabel" wrapText="true" styleClass="sub-header"/>
+            </VBox>
+
+            <VBox spacing="15" styleClass="card">
+                <Label text="Теорія" styleClass="card-title" style="-fx-text-fill: #4f46e5;"/>
+                <Label fx:id="theoryLabel" wrapText="true" style="-fx-font-size: 16;"/>
+            </VBox>
+
+            <HBox spacing="20">
+                <VBox spacing="10" styleClass="card" HBox.hgrow="ALWAYS">
+                    <Label text="Словник" styleClass="card-title"/>
+                    <ListView fx:id="vocabularyListView" prefHeight="200"/>
+                </VBox>
+                <VBox spacing="10" styleClass="card" HBox.hgrow="ALWAYS">
+                    <Label text="Приклади" styleClass="card-title"/>
+                    <ListView fx:id="examplesListView" prefHeight="200"/>
+                </VBox>
+            </HBox>
+
+            <VBox spacing="10" styleClass="card">
+                <Label text="Поради для навчання" styleClass="card-title"/>
+                <ListView fx:id="tipsListView" prefHeight="150"/>
+            </VBox>
+
+            <Button text="Перейти до тесту →" onAction="#handleStartTest" maxWidth="Infinity" styleClass="action-button"/>
+        </VBox>
+    </ScrollPane>
+</VBox>

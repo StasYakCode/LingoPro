@@ -1,0 +1,82 @@
+/* LingoPro Premium White & Minimal Theme - Final */
+.root {
+    -fx-font-family: 'Inter', 'Segoe UI', sans-serif;
+    -fx-background-color: #F5F5F7;
+}
+
+.label { -fx-text-fill: #1D1D1F; }
+.header-label { -fx-text-fill: #1D1D1F; -fx-font-size: 32px; -fx-font-weight: bold; }
+.sub-header { -fx-text-fill: #86868B; -fx-font-size: 16px; }
+
+/* REFINED BACK BUTTON */
+.back-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #0066CC;
+    -fx-font-weight: bold;
+    -fx-border-color: #D1D1D6;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+}
+.back-button:hover {
+    -fx-background-color: #F5F5F7;
+    -fx-border-color: #0066CC;
+}
+
+.sidebar {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 32 24;
+    -fx-pref-width: 260;
+    -fx-border-color: transparent #E5E5EA transparent transparent;
+    -fx-border-width: 1;
+}
+
+.sidebar-title { -fx-text-fill: #1D1D1F; -fx-font-size: 28px; -fx-font-weight: 800; -fx-padding: 0 0 40 12; }
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6E6E73;
+    -fx-font-size: 15px;
+    -fx-padding: 12 16;
+    -fx-background-radius: 8;
+}
+.nav-button-active {
+    -fx-background-color: #F5F5F7;
+    -fx-text-fill: #0066CC;
+    -fx-font-weight: bold;
+}
+
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-padding: 25;
+    -fx-border-color: #E5E5EA;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.02), 10, 0, 0, 2);
+}
+
+.action-button {
+    -fx-background-color: #1D1D1F;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-padding: 12 24;
+    -fx-background-radius: 10;
+}
+
+.welcome-banner {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-padding: 32;
+    -fx-border-left-color: #0066CC;
+    -fx-border-left-width: 5;
+}
+
+.list-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1D1D1F;
+    -fx-border-color: #E5E5EA;
+    -fx-border-radius: 10;
+    -fx-margin: 5 0;
+    -fx-padding: 15;
+}
+.list-cell:filled:selected { -fx-background-color: #F5F5F7; -fx-border-color: #0066CC; }

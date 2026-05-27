@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="30" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.languageapp.controller.TestController" stylesheets="@style.css" styleClass="content-area">
+    <padding><Insets top="50" right="50" bottom="50" left="50"/></padding>
+    
+    <VBox spacing="10" alignment="CENTER" maxWidth="600">
+        <Label fx:id="titleLabel" styleClass="sub-header" text="Питання 1 з 5"/>
+        <Label fx:id="questionLabel" styleClass="header-label" wrapText="true" textAlignment="CENTER"/>
+    </VBox>
+
+    <VBox fx:id="optionsContainer" spacing="15" maxWidth="400" alignment="CENTER"/>
+
+    <Label fx:id="resultLabel" style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #10b981;"/>
+    
+    <Button text="← Назад" onAction="#handleBack" styleClass="secondary-button"/>
+</VBox>

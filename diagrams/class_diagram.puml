@@ -1,0 +1,85 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+enum Language {
+    ENGLISH
+    SPANISH
+    FRENCH
+    GERMAN
+    UKRAINIAN
+}
+
+enum DifficultyLevel {
+    BEGINNER
+    INTERMEDIATE
+    ADVANCED
+}
+
+enum TaskType {
+    MULTIPLE_CHOICE
+    FILL_IN_BLANKS
+    TRANSLATION
+}
+
+abstract class LearningItem {
+    - id: String
+    - title: String
+    - language: Language
+    - difficulty: DifficultyLevel
+    + getId(): String
+    + getTitle(): String
+    + getLanguage(): Language
+    + getDifficulty(): DifficultyLevel
+}
+
+class Lesson extends LearningItem {
+    - content: String
+    + getContent(): String
+}
+
+class TestTask extends LearningItem {
+    - question: String
+    - correctAnswer: String
+    - options: List<String>
+    - taskType: TaskType
+    + checkAnswer(answer: String): boolean
+}
+
+class Exercise extends LearningItem {
+    - instructions: String
+    - expectedResult: String
+}
+
+class VocabularyItem extends LearningItem {
+    - word: String
+    - translation: String
+    - exampleSentence: String
+}
+
+class LearningModule {
+    - id: String
+    - title: String
+    - items: List<LearningItem>
+    + addItem(item: LearningItem)
+    + getItems(): List<LearningItem>
+}
+
+class Course {
+    - id: String
+    - title: String
+    - modules: List<LearningModule>
+    - language: Language
+    + getModules(): List<LearningModule>
+}
+
+class User {
+    - id: String
+    - email: String
+    - name: String
+    - enrolledCourses: List<Course>
+}
+
+Course "1" *-- "many" LearningModule
+LearningModule "1" *-- "many" LearningItem
+
+@enduml

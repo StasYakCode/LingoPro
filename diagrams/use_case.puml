@@ -1,0 +1,24 @@
+@startuml
+left to right direction
+actor "Student" as student
+actor "System" as system
+
+rectangle "Language Learning System" {
+  usecase "Register/Login (Google Auth)" as UC1
+  usecase "View Courses" as UC2
+  usecase "Filter/Sort Materials" as UC3
+  usecase "Take Lesson" as UC4
+  usecase "Take Self-Check Test" as UC5
+  usecase "View Test Results" as UC6
+  usecase "Log Actions/Errors" as UC7
+}
+
+student --> UC1
+student --> UC2
+student --> UC3
+student --> UC4
+student --> UC5
+student --> UC6
+
+system --> UC7
+@enduml

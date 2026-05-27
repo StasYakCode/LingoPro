@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Properties>
+        <Property name="configPath">src/main/resources/config.properties</Property>
+    </Properties>
+
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+        
+        <File name="FileLogger" fileName="logs/app.log">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+        </File>
+
+        <!-- Dynamic SMTP using config.properties -->
+        <SMTP name="Mail" subject="LingoPro: Critical System Error"
+              to="${bundle:config:smtp.to}" from="${bundle:config:smtp.from}"
+              smtpHost="${bundle:config:smtp.host}" smtpPort="${bundle:config:smtp.port}"
+              smtpUsername="${bundle:config:smtp.username}" smtpPassword="${bundle:config:smtp.password}"
+              bufferSize="1">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5level - %msg%n"/>
+        </SMTP>
+    </Appenders>
+
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+        </Root>
+        <Logger name="com.languageapp" level="error">
+            <AppenderRef ref="Mail" level="fatal"/>
+        </Logger>
+    </Loggers>
+</Configuration>

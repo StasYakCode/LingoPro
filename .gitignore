@@ -1,0 +1,7 @@
+target/
+logs/
+*.log
+.idea/
+*.iml
+src/main/resources/config.properties
+src/main/resources/firebase-service-account.json

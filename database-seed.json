@@ -1,0 +1,1758 @@
+{
+  "courses": {
+    "en_a1": {
+      "id": "en_a1",
+      "title": "Англійська A1 - Початковий",
+      "language": "ENGLISH",
+      "modules": {
+        "m1": {
+          "id": "m1",
+          "order": 1,
+          "title": "Рівень A1: Основи",
+          "items": {
+            "l1": {
+              "id": "l1",
+              "order": 1,
+              "type": "LESSON",
+              "title": "1. Alphabet and Pronunciation",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Вивчення англійського алфавіту, звуків та правильної вимови.",
+              "theory": "Англійський алфавіт складається з 26 літер: 5 голосних та 21 приголосної. На початковому рівні дуже важливо навчитися правильно читати букви та звуки, адже вимова в англійській мові часто відрізняється від написання. Користувач має зрозуміти різницю між літерами та звуками, вивчити короткі та довгі голосні звуки, а також найпоширеніші правила читання. Наприклад, буква A може читатися як [æ] у слові cat або як [eɪ] у слові name. Особливу увагу потрібно приділити буквосполученням sh, ch, th, ee, oo. Також необхідно навчитися правильно ставити наголос у словах та розуміти інтонацію в реченнях. Тема формує фундамент для подальшого вивчення мови та розвитку навичок слухання і говоріння.",
+              "vocabulary": [
+                "alphabet - алфавіт",
+                "letter - літера",
+                "sound - звук",
+                "pronunciation - вимова",
+                "vowel - голосна",
+                "consonant - приголосна",
+                "stress - наголос"
+              ],
+              "examples": [
+                "A - apple",
+                "B - book",
+                "C - cat",
+                "D - dog",
+                "E - elephant",
+                "Fish starts with F",
+                "The word 'school' contains the sound [sk]"
+              ],
+              "tips": [
+                "Повторюйте вимову слів вголос.",
+                "Слухайте носіїв мови.",
+                "Практикуйте читання коротких слів щодня.",
+                "Запам'ятовуйте слова разом із правильною вимовою."
+              ],
+              "practiceExercises": [
+                "Запишіть англійський алфавіт.",
+                "Прочитайте 10 слів, звертаючи увагу на вимову.",
+                "Знайдіть 5 слів з довгими голосними."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t1",
+                "questions": [
+                  { "question": "Скільки літер в англійському алфавіті?", "options": ["24", "25", "26", "28"], "correctAnswer": "26" },
+                  { "question": "Яке слово починається на літеру B?", "options": ["Apple", "Book", "Orange", "Egg"], "correctAnswer": "Book" },
+                  { "question": "Яка літера є голосною?", "options": ["B", "T", "A", "K"], "correctAnswer": "A" },
+                  { "question": "Яке буквосполучення читається як звук [ʃ]?", "options": ["th", "sh", "ee", "ch"], "correctAnswer": "sh" },
+                  { "question": "Яке слово має довгий звук A?", "options": ["cat", "hat", "name", "bag"], "correctAnswer": "name" },
+                  { "question": "Що означає pronunciation?", "options": ["Граматика", "Вимова", "Переклад", "Речення"], "correctAnswer": "Вимова" }
+                ]
+              }
+            },
+            "l2": {
+              "id": "l2",
+              "order": 2,
+              "type": "LESSON",
+              "title": "2. Greetings and Introductions",
+              "difficulty": "easy",
+              "estimatedTime": "25 minutes",
+              "description": "Базові привітання та знайомство англійською мовою.",
+              "theory": "Тема Greetings and Introductions допомагає користувачу навчитися вітатися англійською мовою та знайомитися з іншими людьми. Це одна з найважливіших тем для початківців, адже саме з привітання починається будь-яке спілкування. В англійській мові існують формальні та неформальні привітання. Наприклад, слово Hello є універсальним та підходить майже для будь-якої ситуації. Слово Hi використовується частіше серед друзів або знайомих. Вранці люди говорять Good morning, вдень — Good afternoon, а ввечері — Good evening. Для прощання часто використовують Goodbye, Bye або See you later. Щоб представити себе, можна сказати My name is Anna або I am Anna. Також важливо вміти запитати ім’я співрозмовника за допомогою фрази What is your name?. Після знайомства люди часто говорять Nice to meet you. Відповіддю може бути Nice to meet you too. На цьому етапі учень вчиться будувати дуже прості речення та звикає до англійської вимови. Тема також допомагає покращити слухання та розуміння базових фраз. Учень починає використовувати англійську у реальних життєвих ситуаціях. Поступово формується словниковий запас для подальших тем. Рекомендується повторювати привітання вголос та тренувати короткі діалоги щодня. Це допомагає швидше подолати страх говоріння та покращити вимову.",
+              "vocabulary": [
+                "hello - привіт",
+                "hi - привіт (неформально)",
+                "good morning - доброго ранку",
+                "good evening - доброго вечора",
+                "goodbye - до побачення",
+                "bye - бувай",
+                "name - ім'я",
+                "friend - друг",
+                "meet - зустрічати",
+                "welcome - ласкаво просимо"
+              ],
+              "examples": [
+                "Hello! My name is John.",
+                "Hi Anna!",
+                "Good morning everyone.",
+                "Nice to meet you.",
+                "What is your name?"
+              ],
+              "tips": [
+                "Повторюйте фрази вголос.",
+                "Слухайте вимову носіїв мови.",
+                "Практикуйте короткі діалоги.",
+                "Використовуйте нові слова щодня."
+              ],
+              "practiceExercises": [
+                "Представте себе англійською мовою.",
+                "Напишіть 5 привітань.",
+                "Складіть короткий діалог знайомства."
+              ],
+              "dialogues": [
+                {
+                  "person1": "Hello! My name is Kate.",
+                  "person2": "Hi Kate! I am Mike. Nice to meet you."
+                }
+              ],
+              "test": {
+                "id": "t2",
+                "questions": [
+                  { "question": "Яке привітання є неформальним?", "options": ["Hi", "Good evening", "Good afternoon", "Good morning"], "correctAnswer": "Hi" },
+                  { "question": "Як англійською сказати 'Мене звати Олег'?", "options": ["I Oleg", "My Oleg", "My name is Oleg", "Name Oleg"], "correctAnswer": "My name is Oleg" },
+                  { "question": "Що означає 'Nice to meet you'?", "options": ["До побачення", "Приємно познайомитися", "Доброго ранку", "Як справи"], "correctAnswer": "Приємно познайомитися" },
+                  { "question": "Яка фраза використовується ввечері?", "options": ["Good evening", "Good morning", "Hello morning", "Good night day"], "correctAnswer": "Good evening" },
+                  { "question": "Що означає слово 'friend'?", "options": ["Вчитель", "Друг", "Студент", "Ім’я"], "correctAnswer": "Друг" }
+                ]
+              }
+            },
+            "l3": {
+              "id": "l3",
+              "order": 3,
+              "type": "LESSON",
+              "title": "3. Numbers and Dates",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Числа, дати та базові математичні поняття.",
+              "theory": "На рівні A1 важливо вивчити числа від 1 до 100, назви днів тижня, місяців та формати дат. Наприклад: Monday, January, 15th May 2026. Числа від 1 до 12 унікальні (one, two... twelve). Від 13 до 19 додаємо -teen. Десятки мають закінчення -ty (twenty, thirty). Дати використовують порядкові числівники: first, second, third. Місяці та дні тижня завжди пишуться з великої літери.",
+              "vocabulary": [
+                "one - один",
+                "two - два",
+                "ten - десять",
+                "fifteen - п'ятнадцять",
+                "twenty - двадцять",
+                "hundred - сто",
+                "monday - понеділок",
+                "january - січень",
+                "date - дата",
+                "number - число"
+              ],
+              "examples": [
+                "One, Two, Three",
+                "Monday",
+                "January",
+                "Today is the first of May."
+              ],
+              "tips": [
+                "Повторюйте числа вголос.",
+                "Використовуйте числа в повсякденному житті.",
+                "Запам'ятайте дні тижня та місяці."
+              ],
+              "practiceExercises": [
+                "Напишіть числа від 1 до 20.",
+                "Назвіть дні тижня.",
+                "Складіть речення з датами."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t3",
+                "questions": [
+                  { "question": "Як англійською буде число 15?", "options": ["Fifty", "Fifteen", "Five", "Fourteen"], "correctAnswer": "Fifteen" }
+                ]
+              }
+            },
+            "l4": {
+              "id": "l4",
+              "order": 4,
+              "type": "LESSON",
+              "title": "4. Family and Friends",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Лексика на тему сім'ї та друзів.",
+              "theory": "Користувач вивчає слова: mother, father, sister, brother, friend та вчиться описувати свою сім'ю простими реченнями. Parents — батьки. Siblings — брати/сестри. My friend is funny. I have a big family. Використовуйте 'have/has' для опису родинних зв'язків.",
+              "vocabulary": [
+                "mother - мати",
+                "father - батько",
+                "sister - сестра",
+                "brother - брат",
+                "friend - друг",
+                "parents - батьки",
+                "son - син",
+                "daughter - донька"
+              ],
+              "examples": [
+                "This is my mother.",
+                "I have one brother.",
+                "My friend is kind."
+              ],
+              "tips": [
+                "Намалюйте своє родинне дерево.",
+                "Опишіть своїх друзів.",
+                "Використовуйте нові слова в реченнях."
+              ],
+              "practiceExercises": [
+                "Напишіть імена членів вашої родини.",
+                "Опишіть свого найкращого друга.",
+                "Складіть короткий діалог про сім'ю."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t4",
+                "questions": [
+                  { "question": "Як англійською буде 'сестра'?", "options": ["Brother", "Mother", "Sister", "Friend"], "correctAnswer": "Sister" }
+                ]
+              }
+            },
+            "l5": {
+              "id": "l5",
+              "order": 5,
+              "type": "LESSON",
+              "title": "5. Colors and Objects",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Назви кольорів та предметів.",
+              "theory": "Учні вивчають базові кольори: red, blue, green, yellow та назви предметів навколо себе. The sky is blue. The grass is green. Назви предметів: pen, book, table, chair. В англійській прикметник завжди стоїть перед іменником: A red apple.",
+              "vocabulary": [
+                "red - червоний",
+                "blue - синій",
+                "green - зелений",
+                "yellow - жовтий",
+                "white - білий",
+                "black - чорний",
+                "pen - ручка",
+                "book - книга",
+                "table - стіл",
+                "chair - стілець"
+              ],
+              "examples": [
+                "The apple is red.",
+                "The sky is blue.",
+                "I have a black pen."
+              ],
+              "tips": [
+                "Називайте кольори предметів навколо вас.",
+                "Опишіть свою кімнату, використовуючи кольори.",
+                "Запам'ятовуйте слова парами: колір + предмет."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про кольори.",
+                "Назвіть 10 предметів у вашій кімнаті.",
+                "Складіть короткий опис предмета."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t5",
+                "questions": [
+                  { "question": "Який колір означає слово 'green'?", "options": ["Червоний", "Зелений", "Синій", "Жовтий"], "correctAnswer": "Зелений" }
+                ]
+              }
+            },
+            "l6": {
+              "id": "l6",
+              "order": 6,
+              "type": "LESSON",
+              "title": "6. Daily Routine",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Щоденні дії та розклад дня.",
+              "theory": "Користувач вивчає слова та фрази для опису щоденних дій: wake up, eat breakfast, go to school, sleep. Використовуйте Present Simple для регулярних дій. At 8 o'clock — час вказуємо з прийменником at.",
+              "vocabulary": [
+                "wake up - прокидатися",
+                "eat breakfast - снідати",
+                "go to school - йти до школи",
+                "sleep - спати",
+                "work - працювати",
+                "dinner - вечеря",
+                "lunch - обід"
+              ],
+              "examples": [
+                "I wake up at 7 AM.",
+                "I go to school every day.",
+                "She eats breakfast at 8."
+              ],
+              "tips": [
+                "Опишіть свій день англійською.",
+                "Використовуйте годинник для тренування часу.",
+                "Запам'ятовуйте фрази, а не окремі слова."
+              ],
+              "practiceExercises": [
+                "Напишіть свій розклад дня.",
+                "Складіть 5 речень про щоденні дії.",
+                "Розкажіть про свій ранок."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t6",
+                "questions": [
+                  { "question": "Що означає 'wake up'?", "options": ["Лягати спати", "Прокидатися", "Йти в школу", "Їсти"], "correctAnswer": "Прокидатися" }
+                ]
+              }
+            },
+            "l7": {
+              "id": "l7",
+              "order": 7,
+              "type": "LESSON",
+              "title": "7. Food and Drinks",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Їжа та напої.",
+              "theory": "Тема допомагає вивчити назви продуктів, напоїв та формувати прості замовлення в кафе. Water, juice, tea, coffee. Pizza, pasta, salad. I would like... — ввічлива форма замовлення. Check, please — попросити рахунок. Смачна їжа — delicious food.",
+              "vocabulary": [
+                "water - вода",
+                "juice - сік",
+                "tea - чай",
+                "coffee - кава",
+                "pizza - піца",
+                "apple - яблуко",
+                "bread - хліб",
+                "milk - молоко"
+              ],
+              "examples": [
+                "I like pizza.",
+                "Can I have some water?",
+                "She drinks coffee."
+              ],
+              "tips": [
+                "Назвіть свої улюблені страви.",
+                "Складіть меню для ресторану.",
+                "Запам'ятовуйте слова за категоріями (фрукти, овочі)."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 улюблених страв.",
+                "Складіть діалог замовлення в кафе.",
+                "Назвіть 10 продуктів, які ви їсте щодня."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t7",
+                "questions": [
+                  { "question": "Що означає 'water'?", "options": ["Сік", "Молоко", "Вода", "Чай"], "correctAnswer": "Вода" }
+                ]
+              }
+            },
+            "l8": {
+              "id": "l8",
+              "order": 8,
+              "type": "LESSON",
+              "title": "8. Present Simple",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Теперішній простий час.",
+              "theory": "Present Simple використовується для опису регулярних дій та фактів. Формула: Subject + Verb. Для he/she/it додається закінчення -s. Питання: Do you play? Заперечення: I do not play. Використовуйте для фактів та звичок.",
+              "vocabulary": [
+                "play - грати",
+                "work - працювати",
+                "like - подобатися",
+                "do - робити",
+                "does - робить (для he/she/it)",
+                "every day - щодня",
+                "always - завжди"
+              ],
+              "examples": [
+                "I play football.",
+                "She likes music.",
+                "Do you work?",
+                "He does not like coffee."
+              ],
+              "tips": [
+                "Звертайте увагу на закінчення -s.",
+                "Практикуйте питання та заперечення.",
+                "Опишіть свої звички, використовуючи Present Simple."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свої звички.",
+                "Складіть 3 питання в Present Simple.",
+                "Перетворіть речення в заперечні."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t8",
+                "questions": [
+                  { "question": "Оберіть правильне речення.", "options": ["She play football", "She plays football", "She playing football", "She played football"], "correctAnswer": "She plays football" }
+                ]
+              }
+            },
+            "l9": {
+              "id": "l9",
+              "order": 9,
+              "type": "LESSON",
+              "title": "9. Places in the City",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Місця в місті та орієнтування.",
+              "theory": "Вивчення назв місць: school, hospital, supermarket, park та базових фраз для запитання дороги. Where is...? — де знаходиться? Next to — поруч. Turn left — поверніть ліворуч. Місто — city або town.",
+              "vocabulary": [
+                "city - місто",
+                "street - вулиця",
+                "park - парк",
+                "shop - магазин",
+                "hospital - лікарня",
+                "school - школа",
+                "museum - музей",
+                "bank - банк"
+              ],
+              "examples": [
+                "Where is the hospital?",
+                "The park is near the school.",
+                "Turn left at the bank."
+              ],
+              "tips": [
+                "Намалюйте карту міста та підпишіть місця.",
+                "Практикуйте запитувати дорогу.",
+                "Опишіть своє місто англійською."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 місць у вашому місті.",
+                "Складіть діалог, як запитати дорогу.",
+                "Опишіть, як дістатися до магазину."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t9",
+                "questions": [
+                  { "question": "Що означає 'park'?", "options": ["Магазин", "Парк", "Школа", "Лікарня"], "correctAnswer": "Парк" }
+                ]
+              }
+            },
+            "l10": {
+              "id": "l10",
+              "order": 10,
+              "type": "LESSON",
+              "title": "10. Basic Questions",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Побудова простих запитань.",
+              "theory": "Для побудови запитань використовують допоміжні слова: What, Where, When, Why, Who, How. У Present Simple використовують do/does. Питальні слова ставимо на перше місце.",
+              "vocabulary": [
+                "who - хто",
+                "what - що",
+                "where - де",
+                "when - коли",
+                "why - чому",
+                "how - як",
+                "question - питання"
+              ],
+              "examples": [
+                "Where do you live?",
+                "What is your name?",
+                "How are you?"
+              ],
+              "tips": [
+                "Практикуйте ставити питання до будь-якого речення.",
+                "Запам'ятайте питальні слова.",
+                "Складіть 10 питань про себе."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 питань з 'What'.",
+                "Складіть 5 питань з 'Where'.",
+                "Запитайте у друга 3 питання англійською."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t10",
+                "questions": [
+                  { "question": "Яке слово використовується для питання про місце?", "options": ["Why", "Where", "When", "How"], "correctAnswer": "Where" }
+                ]
+              }
+            },
+            "en_a1_final": {
+              "id": "en_a1_final",
+              "order": 11,
+              "type": "LESSON",
+              "title": "🎓 ФІНАЛЬНИЙ ІСПИТ РІВНЯ A1",
+              "difficulty": "easy",
+              "estimatedTime": "40 minutes",
+              "description": "Перевірка всіх знань рівня A1.",
+              "theory": "Цей тест містить питання з усіх 10 тем, які ви вивчили на рівні A1. Він допоможе вам оцінити ваш прогрес та закріпити отримані знання. Успіху!",
+              "vocabulary": [],
+              "examples": [],
+              "tips": ["Уважно читайте питання.", "Не поспішайте.", "Перевірте свої відповіді."],
+              "practiceExercises": [],
+              "dialogues": [],
+              "test": {
+                "id": "t_en_a1_final",
+                "questions": [
+                  { "question": "Як англійською буде число 15?", "options": ["Fifty", "Fifteen", "Five", "Fourteen"], "correctAnswer": "Fifteen" },
+                  { "question": "Яке привітання є неформальним?", "options": ["Hi", "Good evening", "Good afternoon", "Good morning"], "correctAnswer": "Hi" },
+                  { "question": "Що означає 'wake up'?", "options": ["Лягати спати", "Прокидатися", "Йти в школу", "Їсти"], "correctAnswer": "Прокидатися" },
+                  { "question": "Оберіть правильне речення.", "options": ["She play football", "She plays football", "She playing football", "She played football"], "correctAnswer": "She plays football" },
+                  { "question": "Що означає 'park'?", "options": ["Магазин", "Парк", "Школа", "Лікарня"], "correctAnswer": "Парк" }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "en_a2": {
+      "id": "en_a2",
+      "title": "Англійська A2 - Середній",
+      "language": "ENGLISH",
+      "modules": {
+        "m1": {
+          "id": "m_a2",
+          "order": 1,
+          "title": "Рівень A2: Спілкування",
+          "items": {
+            "l11": {
+              "id": "l11",
+              "order": 1,
+              "type": "LESSON",
+              "title": "11. Past Simple",
+              "difficulty": "medium",
+              "estimatedTime": "25 minutes",
+              "description": "Минулий простий час.",
+              "theory": "Past Simple використовується для дій, які відбулися в минулому. Для правильних дієслів додається -ed. Неправильні дієслова треба вчити: go -> went, see -> saw. Питання: Did you see? Заперечення: I did not see.",
+              "vocabulary": [
+                "yesterday - вчора",
+                "ago - тому",
+                "last week - минулого тижня",
+                "went - пішов",
+                "saw - бачив",
+                "did - робив",
+                "was - був"
+              ],
+              "examples": [
+                "I visited London last year.",
+                "She watched a movie yesterday.",
+                "Did you go to the party?",
+                "They did not like the food."
+              ],
+              "tips": [
+                "Складіть список неправильних дієслів.",
+                "Практикуйте розповіді про минулі події.",
+                "Звертайте увагу на часові маркери (yesterday, last)."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свій минулий день.",
+                "Перетворіть речення в Past Simple.",
+                "Складіть 3 питання в Past Simple."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t11",
+                "questions": [
+                  { "question": "Яка форма дієслова 'play' у Past Simple?", "options": ["played", "playing", "plays", "play"], "correctAnswer": "played" }
+                ]
+              }
+            },
+            "l12": {
+              "id": "l12",
+              "order": 2,
+              "type": "LESSON",
+              "title": "12. Future Simple",
+              "difficulty": "medium",
+              "estimatedTime": "20 minutes",
+              "description": "Майбутній простий час.",
+              "theory": "Future Simple утворюється за допомогою will + verb. I will travel tomorrow. Використовуйте для прогнозів та раптових рішень. Won't = will not. Shall використовується для пропозицій.",
+              "vocabulary": [
+                "will - буду",
+                "tomorrow - завтра",
+                "soon - скоро",
+                "future - майбутнє",
+                "next year - наступного року",
+                "hope - сподіватися"
+              ],
+              "examples": [
+                "I will travel tomorrow.",
+                "She will call you later.",
+                "Will you help me?",
+                "I won't be late."
+              ],
+              "tips": [
+                "Практикуйте прогнози погоди.",
+                "Складіть плани на вихідні.",
+                "Використовуйте 'will' для обіцянок."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свої плани на майбутнє.",
+                "Складіть 3 питання в Future Simple.",
+                "Перетворіть речення в заперечні."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t12",
+                "questions": [
+                  { "question": "Яке допоміжне слово використовується у Future Simple?", "options": ["did", "do", "will", "has"], "correctAnswer": "will" }
+                ]
+              }
+            },
+            "l13": {
+              "id": "l13",
+              "order": 3,
+              "type": "LESSON",
+              "title": "13. Shopping",
+              "difficulty": "medium",
+              "estimatedTime": "25 minutes",
+              "description": "Покупки та спілкування в магазині.",
+              "theory": "Користувач вчиться питати про ціну, розмір та кількість товару. How much is it? - Скільки це коштує? I am just looking - я просто дивлюсь. Size, price, discount. Можна заплатити готівкою (cash) або картою (card).",
+              "vocabulary": [
+                "buy - купувати",
+                "sell - продавати",
+                "price - ціна",
+                "cash - готівка",
+                "card - картка",
+                "size - розмір",
+                "fit - підходити (за розміром)",
+                "discount - знижка"
+              ],
+              "examples": [
+                "How much is this shirt?",
+                "I would like to buy shoes.",
+                "What size is it?",
+                "Do you have a discount?"
+              ],
+              "tips": [
+                "Складіть список покупок.",
+                "Практикуйте діалоги в магазині.",
+                "Запам'ятовуйте фрази для торгівлі."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свої останні покупки.",
+                "Складіть діалог покупки одягу.",
+                "Назвіть 10 предметів, які можна купити в супермаркеті."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t13",
+                "questions": [
+                  { "question": "Що означає 'How much'?", "options": ["Скільки коштує", "Де знаходиться", "Коли буде", "Який розмір"], "correctAnswer": "Скільки коштує" }
+                ]
+              }
+            },
+            "l14": {
+              "id": "l14",
+              "order": 4,
+              "type": "LESSON",
+              "title": "14. Travel and Transport",
+              "difficulty": "medium",
+              "estimatedTime": "25 minutes",
+              "description": "Подорожі та транспорт.",
+              "theory": "Вивчення слів: bus, train, airport, ticket та фраз для подорожей. Check-in — реєстрація. Gate — вихід на посадку. Подорож — travel або journey.",
+              "vocabulary": [
+                "ticket - квиток",
+                "plane - літак",
+                "airport - аеропорт",
+                "station - станція",
+                "luggage - багаж",
+                "travel - подорожувати",
+                "bus - автобус",
+                "train - потяг"
+              ],
+              "examples": [
+                "Where is the train station?",
+                "I need a ticket to London.",
+                "My flight is at 10 AM."
+              ],
+              "tips": [
+                "Сплануйте свою ідеальну подорож.",
+                "Практикуйте діалоги в аеропорту.",
+                "Запам'ятовуйте назви видів транспорту."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свою останню подорож.",
+                "Складіть діалог покупки квитка.",
+                "Опишіть свій улюблений вид транспорту."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t14",
+                "questions": [
+                  { "question": "Що означає 'airport'?", "options": ["Автобус", "Квиток", "Аеропорт", "Потяг"], "correctAnswer": "Аеропорт" }
+                ]
+              }
+            },
+            "l15": {
+              "id": "l15",
+              "order": 5,
+              "type": "LESSON",
+              "title": "15. Weather",
+              "difficulty": "medium",
+              "estimatedTime": "20 minutes",
+              "description": "Погода та пори року.",
+              "theory": "Користувач вивчає слова sunny, rainy, cloudy, snowy, windy та опис погоди. What's the weather like? — яка зараз погода? It is freezing — дуже холодно. It is boiling — дуже спекотно.",
+              "vocabulary": [
+                "sun - сонце",
+                "rain - дощ",
+                "cloud - хмара",
+                "snow - сніг",
+                "wind - вітер",
+                "hot - гарячий",
+                "cold - холодний",
+                "sunny - сонячно",
+                "rainy - дощово"
+              ],
+              "examples": [
+                "It is sunny today.",
+                "Winter is cold.",
+                "What's the weather like?",
+                "It's raining."
+              ],
+              "tips": [
+                "Опишіть погоду за вікном.",
+                "Складіть прогноз погоди.",
+                "Запам'ятовуйте слова, пов'язані з порами року."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про погоду.",
+                "Опишіть свою улюблену пору року.",
+                "Складіть діалог про погоду."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t15",
+                "questions": [
+                  { "question": "Що означає 'rainy'?", "options": ["Сонячно", "Вітряно", "Дощово", "Сніжно"], "correctAnswer": "Дощово" }
+                ]
+              }
+            },
+            "l16": {
+              "id": "l16",
+              "order": 6,
+              "type": "LESSON",
+              "title": "16. Present Continuous",
+              "difficulty": "medium",
+              "estimatedTime": "25 minutes",
+              "description": "Теперішній тривалий час.",
+              "theory": "Present Continuous описує дії, які відбуваються зараз. Формула: am/is/are + verb-ing. I am reading now. Дія відбувається прямо зараз. Не використовуйте зі станами (like, know, believe).",
+              "vocabulary": [
+                "now - зараз",
+                "at the moment - в даний момент",
+                "studying - навчатися",
+                "reading - читати",
+                "running - бігти",
+                "watching - дивитися"
+              ],
+              "examples": [
+                "I am studying now.",
+                "They are playing football.",
+                "She is watching TV.",
+                "What are you doing?"
+              ],
+              "tips": [
+                "Опишіть, що ви робите прямо зараз.",
+                "Практикуйте питання та заперечення.",
+                "Звертайте увагу на дієслова, які не використовуються в Continuous."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про дії, що відбуваються зараз.",
+                "Складіть 3 питання в Present Continuous.",
+                "Опишіть картинку, використовуючи Present Continuous."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t16",
+                "questions": [
+                  { "question": "Оберіть правильне речення.", "options": ["She is reading", "She reading", "She read", "She reads"], "correctAnswer": "She is reading" }
+                ]
+              }
+            },
+            "l17": {
+              "id": "l17",
+              "order": 7,
+              "type": "LESSON",
+              "title": "17. Health and Body",
+              "difficulty": "medium",
+              "estimatedTime": "20 minutes",
+              "description": "Тіло та здоров'я.",
+              "theory": "Тема включає назви частин тіла та фрази для опису самопочуття. Head, arm, leg, back. I have a headache. I feel sick. Doctor, medicine, pharmacy. Бережіть себе — take care.",
+              "vocabulary": [
+                "head - голова",
+                "arm - рука",
+                "leg - нога",
+                "body - тіло",
+                "health - здоров'я",
+                "doctor - лікар",
+                "sick - хворий",
+                "pain - біль"
+              ],
+              "examples": [
+                "My head hurts.",
+                "I feel sick.",
+                "She has a strong body."
+              ],
+              "tips": [
+                "Назвіть частини свого тіла.",
+                "Опишіть, як ви почуваєтеся.",
+                "Запам'ятовуйте фрази для опису симптомів."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про своє здоров'я.",
+                "Складіть діалог з лікарем.",
+                "Назвіть 10 частин тіла."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t17",
+                "questions": [
+                  { "question": "Що означає 'head'?", "options": ["Нога", "Рука", "Голова", "Око"], "correctAnswer": "Голова" }
+                ]
+              }
+            },
+            "l18": {
+              "id": "l18",
+              "order": 8,
+              "type": "LESSON",
+              "title": "18. Hobbies",
+              "difficulty": "medium",
+              "estimatedTime": "20 minutes",
+              "description": "Хобі та інтереси.",
+              "theory": "Користувач вчиться розповідати про свої захоплення. I like, I enjoy, I love. Reading, swimming, painting, gaming. My hobby is... — моє хобі це. Це цікаво — it is interesting.",
+              "vocabulary": [
+                "hobby - хобі",
+                "interest - інтерес",
+                "sport - спорт",
+                "music - музика",
+                "books - книги",
+                "game - гра",
+                "painting - малювання"
+              ],
+              "examples": [
+                "I enjoy reading books.",
+                "She likes painting.",
+                "My hobby is playing football."
+              ],
+              "tips": [
+                "Розкажіть про свої хобі.",
+                "Запитайте про хобі у друзів.",
+                "Запам'ятовуйте дієслова, пов'язані з хобі."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свої хобі.",
+                "Складіть діалог про хобі.",
+                "Назвіть 10 популярних хобі."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t18",
+                "questions": [
+                  { "question": "Що означає 'reading books'?", "options": ["Грати у футбол", "Читати книги", "Малювати", "Подорожувати"], "correctAnswer": "Читати книги" }
+                ]
+              }
+            },
+            "l19": {
+              "id": "l19",
+              "order": 9,
+              "type": "LESSON",
+              "title": "19. Comparatives and Superlatives",
+              "difficulty": "medium",
+              "estimatedTime": "25 minutes",
+              "description": "Ступені порівняння прикметників.",
+              "theory": "Для коротких прикметників додається -er та -est. Наприклад: tall, taller, tallest. Довгі слова: Beautiful -> More beautiful. Irregular: Good -> Better, Bad -> Worse. Than — ніж.",
+              "vocabulary": [
+                "tall - високий",
+                "taller - вищий",
+                "tallest - найвищий",
+                "small - маленький",
+                "smaller - менший",
+                "smallest - найменший",
+                "good - хороший",
+                "better - кращий",
+                "best - найкращий"
+              ],
+              "examples": [
+                "This car is faster.",
+                "He is the tallest boy.",
+                "She is more beautiful than him.",
+                "This is the best book."
+              ],
+              "tips": [
+                "Порівняйте предмети навколо вас.",
+                "Запам'ятайте неправильні форми.",
+                "Практикуйте речення з 'than'."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень з порівняннями.",
+                "Складіть 3 речення з найвищим ступенем.",
+                "Порівняйте двох друзів."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t19",
+                "questions": [
+                  { "question": "Яка форма слова 'small' у найвищому ступені?", "options": ["smaller", "smallest", "smallerest", "most small"], "correctAnswer": "smallest" }
+                ]
+              }
+            },
+            "l20": {
+              "id": "l20",
+              "order": 10,
+              "type": "LESSON",
+              "title": "20. Modal Verbs",
+              "difficulty": "medium",
+              "estimatedTime": "20 minutes",
+              "description": "Модальні дієслова can, must, should.",
+              "theory": "Модальні дієслова використовуються для вираження можливості, обов'язку та поради. Can — можу. Must — мушу (обов'язок). Should — варто (порада). May — дозвольте. Після них частка 'to' не ставиться.",
+              "vocabulary": [
+                "can - можу",
+                "must - мушу",
+                "should - варто",
+                "may - можу (дозвіл)",
+                "could - міг би",
+                "would - хотів би"
+              ],
+              "examples": [
+                "I can swim.",
+                "You should sleep more.",
+                "He must go.",
+                "May I come in?"
+              ],
+              "tips": [
+                "Практикуйте речення з модальними дієсловами.",
+                "Запам'ятайте, що після них не ставиться 'to'.",
+                "Використовуйте їх для вираження різних відтінків."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень з 'can'.",
+                "Складіть 3 поради з 'should'.",
+                "Перетворіть речення, використовуючи 'must'."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t20",
+                "questions": [
+                  { "question": "Яке слово використовується для поради?", "options": ["must", "should", "can", "do"], "correctAnswer": "should" }
+                ]
+              }
+            },
+            "en_a2_final": {
+              "id": "en_a2_final",
+              "order": 11,
+              "type": "LESSON",
+              "title": "🎓 ФІНАЛЬНИЙ ІСПИТ РІВНЯ A2",
+              "difficulty": "medium",
+              "estimatedTime": "45 minutes",
+              "description": "Перевірка всіх знань рівня A2.",
+              "theory": "Цей тест містить питання з усіх 10 тем, які ви вивчили на рівні A2. Він допоможе вам оцінити ваш прогрес та закріпити отримані знання. Успіху!",
+              "vocabulary": [],
+              "examples": [],
+              "tips": ["Уважно читайте питання.", "Не поспішайте.", "Перевірте свої відповіді."],
+              "practiceExercises": [],
+              "dialogues": [],
+              "test": {
+                "id": "t_en_a2_final",
+                "questions": [
+                  { "question": "Яка форма дієслова 'play' у Past Simple?", "options": ["played", "playing", "plays", "play"], "correctAnswer": "played" },
+                  { "question": "Яке допоміжне слово використовується у Future Simple?", "options": ["did", "do", "will", "has"], "correctAnswer": "will" },
+                  { "question": "Що означає 'How much'?", "options": ["Скільки коштує", "Де знаходиться", "Коли буде", "Який розмір"], "correctAnswer": "Скільки коштує" },
+                  { "question": "Що означає 'airport'?", "options": ["Автобус", "Квиток", "Аеропорт", "Потяг"], "correctAnswer": "Аеропорт" },
+                  { "question": "Що означає 'rainy'?", "options": ["Сонячно", "Вітряно", "Дощово", "Сніжно"], "correctAnswer": "Дощово" }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "en_b1": {
+      "id": "en_b1",
+      "title": "Англійська B1 - Просунутий",
+      "language": "ENGLISH",
+      "modules": {
+        "m1": {
+          "id": "m_b1",
+          "order": 1,
+          "title": "Рівень B1: Впевненість",
+          "items": {
+            "l21": {
+              "id": "l21",
+              "order": 1,
+              "type": "LESSON",
+              "title": "21. Present Perfect",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Теперішній доконаний час.",
+              "theory": "Present Perfect використовується для опису досвіду або дій, що мають результат у теперішньому. Формула: have/has + V3. I have visited Paris. Дія в минулому має зв'язок з теперішнім. Just, already, yet, ever, never — маркери часу.",
+              "vocabulary": [
+                "have - мати",
+                "has - має",
+                "visited - відвідав",
+                "finished - закінчив",
+                "already - вже",
+                "yet - ще",
+                "never - ніколи",
+                "ever - коли-небудь"
+              ],
+              "examples": [
+                "I have visited Paris.",
+                "She has finished her homework.",
+                "Have you ever been to London?",
+                "I haven't seen him yet."
+              ],
+              "tips": [
+                "Звертайте увагу на маркери часу.",
+                "Практикуйте речення з 'for' та 'since'.",
+                "Запам'ятайте третю форму неправильних дієслів."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень в Present Perfect.",
+                "Складіть 3 питання в Present Perfect.",
+                "Опишіть свій досвід, використовуючи Present Perfect."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t21",
+                "questions": [
+                  { "question": "Яка допоміжна форма використовується з he/she?", "options": ["have", "has", "had", "did"], "correctAnswer": "has" }
+                ]
+              }
+            },
+            "l22": {
+              "id": "l22",
+              "order": 2,
+              "type": "LESSON",
+              "title": "22. Passive Voice",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Пасивний стан.",
+              "theory": "Passive Voice використовується, коли важлива дія, а не виконавець. Be + V3. The book was written in 2020. Об'єкт важливіший за виконавця. By — вказує на того, хто зробив дію.",
+              "vocabulary": [
+                "was - був",
+                "were - були",
+                "written - написаний",
+                "made - зроблений",
+                "built - побудований",
+                "by - ким/чим"
+              ],
+              "examples": [
+                "The book was written in 2020.",
+                "The cake is made by Anna.",
+                "The house was built last year."
+              ],
+              "tips": [
+                "Перетворюйте активні речення в пасивні.",
+                "Звертайте увагу на форму дієслова 'to be'.",
+                "Практикуйте речення з 'by'."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень в Passive Voice.",
+                "Перетворіть активні речення в пасивні.",
+                "Опишіть процес, використовуючи Passive Voice."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t22",
+                "questions": [
+                  { "question": "Яке речення є Passive Voice?", "options": ["Anna wrote a book", "The book was written by Anna", "Anna is writing", "Anna writes books"], "correctAnswer": "The book was written by Anna" }
+                ]
+              }
+            },
+            "l23": {
+              "id": "l23",
+              "order": 3,
+              "type": "LESSON",
+              "title": "23. Conditionals",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Умовні речення.",
+              "theory": "Conditionals використовуються для опису можливих ситуацій та їх наслідків. If it rains, I will stay home. Real and unreal situations. If + Present, Will + Verb. If I were you... — якби я був на твоєму місці.",
+              "vocabulary": [
+                "if - якщо",
+                "unless - якщо не",
+                "condition - умова",
+                "result - результат",
+                "happen - статися",
+                "would - би",
+                "will - буде"
+              ],
+              "examples": [
+                "If it rains, I will stay home.",
+                "If I had money, I would travel.",
+                "Unless you study, you won't pass."
+              ],
+              "tips": [
+                "Розрізняйте типи умовних речень.",
+                "Практикуйте речення з 'if' та 'unless'.",
+                "Складіть 5 умовних речень про своє життя."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 умовних речень.",
+                "Перетворіть речення, використовуючи різні типи умовних.",
+                "Складіть діалог з умовними реченнями."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t23",
+                "questions": [
+                  { "question": "Яке слово зазвичай використовується в умовних реченнях?", "options": ["because", "if", "when", "while"], "correctAnswer": "if" }
+                ]
+              }
+            },
+            "l24": {
+              "id": "l24",
+              "order": 4,
+              "type": "LESSON",
+              "title": "24. Work and Career",
+              "difficulty": "hard",
+              "estimatedTime": "25 minutes",
+              "description": "Робота та кар'єра.",
+              "theory": "Вивчення професій, співбесід та офісної лексики. Job interview, salary, promotion, manager, skills. I work as a... CV — резюме. Freelance — вільна робота.",
+              "vocabulary": [
+                "career - кар'єра",
+                "salary - зарплата",
+                "office - офіс",
+                "skills - навички",
+                "manager - менеджер",
+                "job interview - співбесіда",
+                "promotion - підвищення"
+              ],
+              "examples": [
+                "I work as a developer.",
+                "She has a job interview tomorrow.",
+                "My salary is good."
+              ],
+              "tips": [
+                "Опишіть свою ідеальну роботу.",
+                "Практикуйте діалоги співбесіди.",
+                "Запам'ятовуйте назви професій."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свою роботу.",
+                "Складіть діалог співбесіди.",
+                "Назвіть 10 професій."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t24",
+                "questions": [
+                  { "question": "Що означає 'job interview'?", "options": ["Відпустка", "Співбесіда", "Підвищення", "Офіс"], "correctAnswer": "Співбесіда" }
+                ]
+              }
+            },
+            "l25": {
+              "id": "l25",
+              "order": 5,
+              "type": "LESSON",
+              "title": "25. Technology",
+              "difficulty": "hard",
+              "estimatedTime": "25 minutes",
+              "description": "Технології та інтернет.",
+              "theory": "Тема включає лексику про комп'ютери, інтернет та сучасні технології. Smartphone, laptop, internet, social media, software. Upload and download. AI — штучний інтелект.",
+              "vocabulary": [
+                "online - онлайн",
+                "web - веб",
+                "device - пристрій",
+                "app - додаток",
+                "data - дані",
+                "connection - з'єднання",
+                "tech - технології",
+                "laptop - ноутбук"
+              ],
+              "examples": [
+                "I use a laptop every day.",
+                "The internet is very important today.",
+                "She is always online."
+              ],
+              "tips": [
+                "Опишіть свої улюблені гаджети.",
+                "Практикуйте обговорення новин технологій.",
+                "Запам'ятовуйте слова, пов'язані з інтернетом."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про технології.",
+                "Складіть діалог про використання смартфона.",
+                "Назвіть 10 технологічних термінів."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t25",
+                "questions": [
+                  { "question": "Що означає 'laptop'?", "options": ["Телефон", "Ноутбук", "Телевізор", "Планшет"], "correctAnswer": "Ноутбук" }
+                ]
+              }
+            },
+            "l26": {
+              "id": "l26",
+              "order": 6,
+              "type": "LESSON",
+              "title": "26. Education",
+              "difficulty": "hard",
+              "estimatedTime": "25 minutes",
+              "description": "Освіта та навчання.",
+              "theory": "Користувач вивчає слова university, course, exam, degree та фрази для навчання. Graduate — випускник. Scholarship — стипендія.",
+              "vocabulary": [
+                "study - навчатися",
+                "learn - вивчати",
+                "exam - екзамен",
+                "degree - ступінь",
+                "university - університет",
+                "course - курс",
+                "grade - оцінка"
+              ],
+              "examples": [
+                "I study at university.",
+                "She passed the exam.",
+                "He has a master's degree."
+              ],
+              "tips": [
+                "Опишіть свою освіту.",
+                "Практикуйте діалоги про навчання.",
+                "Запам'ятовуйте слова, пов'язані з університетом."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про свою освіту.",
+                "Складіть діалог про вибір курсу.",
+                "Назвіть 10 термінів, пов'язаних з освітою."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t26",
+                "questions": [
+                  { "question": "Що означає 'exam'?", "options": ["Лекція", "Екзамен", "Урок", "Книга"], "correctAnswer": "Екзамен" }
+                ]
+              }
+            },
+            "l27": {
+              "id": "l27",
+              "order": 7,
+              "type": "LESSON",
+              "title": "27. Environment",
+              "difficulty": "hard",
+              "estimatedTime": "25 minutes",
+              "description": "Навколишнє середовище.",
+              "theory": "Тема допомагає обговорювати природу, забруднення та екологію. Nature, pollution, climate change, recycling, green energy. Protect the planet. Waste — відходи.",
+              "vocabulary": [
+                "nature - природа",
+                "planet - планета",
+                "green - зелений",
+                "pollution - забруднення",
+                "waste - відходи",
+                "recycle - переробляти",
+                "earth - земля"
+              ],
+              "examples": [
+                "We should recycle plastic.",
+                "Air pollution is dangerous.",
+                "Protect the environment."
+              ],
+              "tips": [
+                "Опишіть проблеми екології.",
+                "Практикуйте обговорення захисту природи.",
+                "Запам'ятовуйте слова, пов'язані з екологією."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень про навколишнє середовище.",
+                "Складіть діалог про переробку сміття.",
+                "Назвіть 10 екологічних термінів."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t27",
+                "questions": [
+                  { "question": "Що означає 'recycle'?", "options": ["Знищувати", "Переробляти", "Купувати", "Спалювати"], "correctAnswer": "Переробляти" }
+                ]
+              }
+            },
+            "l28": {
+              "id": "l28",
+              "order": 8,
+              "type": "LESSON",
+              "title": "28. Reported Speech",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Непряма мова.",
+              "theory": "Reported Speech використовується для передачі чужих слів. He said that... She told me... Крок назад у часі: is -> was, will -> would. Передача чужих думок.",
+              "vocabulary": [
+                "said - сказав",
+                "told - розповів",
+                "asked - запитав",
+                "reported - повідомив",
+                "message - повідомлення",
+                "claim - стверджувати"
+              ],
+              "examples": [
+                "She said that she was tired.",
+                "He told me he would come later.",
+                "They asked if I was busy."
+              ],
+              "tips": [
+                "Практикуйте перетворення прямої мови в непряму.",
+                "Звертайте увагу на зміну часів.",
+                "Запам'ятовуйте дієслова, які використовуються в Reported Speech."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень в Reported Speech.",
+                "Перетворіть пряму мову в непряму.",
+                "Складіть діалог, використовуючи Reported Speech."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t28",
+                "questions": [
+                  { "question": "Яка конструкція використовується в Reported Speech?", "options": ["said that", "is saying", "tell now", "speak direct"], "correctAnswer": "said that" }
+                ]
+              }
+            },
+            "l29": {
+              "id": "l29",
+              "order": 9,
+              "type": "LESSON",
+              "title": "29. Phrasal Verbs",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Фразові дієслова.",
+              "theory": "Фразові дієслова складаються з дієслова та прийменника або прислівника. Get up, switch on, look for, give up. Дієслово + прийменник змінює значення. Контекст — понад усе.",
+              "vocabulary": [
+                "get up - вставати",
+                "switch on - увімкнути",
+                "look for - шукати",
+                "give up - здаватися",
+                "take off - злітати",
+                "go on - продовжувати"
+              ],
+              "examples": [
+                "Wake up!",
+                "Turn on the light.",
+                "Don't give up!",
+                "I'm looking for my keys."
+              ],
+              "tips": [
+                "Запам'ятовуйте фразові дієслова в контексті.",
+                "Практикуйте їх у реченнях.",
+                "Складіть список найпопулярніших фразових дієслів."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень з фразовими дієсловами.",
+                "Складіть діалог, використовуючи фразові дієслова.",
+                "Перетворіть речення, використовуючи фразові дієслова."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t29",
+                "questions": [
+                  { "question": "Що означає 'turn on'?", "options": ["Вимкнути", "Увімкнути", "Зупинити", "Прокинутися"], "correctAnswer": "Увімкнути" }
+                ]
+              }
+            },
+            "l30": {
+              "id": "l30",
+              "order": 10,
+              "type": "LESSON",
+              "title": "30. Conversation Practice",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Практика діалогів.",
+              "theory": "Користувач практикує реальні ситуації: знайомство, подорожі, робота, покупки. Використовуйте всі знання. Не бійтеся помилок — це шлях до успіху!",
+              "vocabulary": [
+                "speak - говорити",
+                "fluently - вільно",
+                "context - контекст",
+                "accent - акцент",
+                "idiom - ідіома",
+                "expression - вираз",
+                "talk - розмовляти"
+              ],
+              "examples": [
+                "Can you help me?",
+                "How long does it take?",
+                "I would like to order."
+              ],
+              "tips": [
+                "Практикуйте розмови з носіями мови.",
+                "Записуйте себе на диктофон.",
+                "Не бійтеся робити помилки."
+              ],
+              "practiceExercises": [
+                "Складіть діалог про подорож.",
+                "Практикуйте розмову з другом.",
+                "Напишіть 5 питань для розмови."
+              ],
+              "dialogues": [
+                {
+                  "person1": "Hello! How are you?",
+                  "person2": "I'm fine, thanks. And you?"
+                }
+              ],
+              "test": {
+                "id": "t30",
+                "questions": [
+                  { "question": "Що означає 'Can you help me?'", "options": ["Ти можеш мені допомогти?", "Я хочу піти", "Скільки це коштує?", "Де знаходиться вокзал?"], "correctAnswer": "Ти можеш мені допомогти?" }
+                ]
+              }
+            },
+            "en_b1_final": {
+              "id": "en_b1_final",
+              "order": 11,
+              "type": "LESSON",
+              "title": "🎓 ФІНАЛЬНИЙ ІСПИТ РІВНЯ B1",
+              "difficulty": "hard",
+              "estimatedTime": "60 minutes",
+              "description": "Перевірка всіх знань рівня B1.",
+              "theory": "Цей тест містить питання з усіх 10 тем, які ви вивчили на рівні B1. Він допоможе вам оцінити ваш прогрес та закріпити отримані знання. Успіху!",
+              "vocabulary": [],
+              "examples": [],
+              "tips": ["Уважно читайте питання.", "Не поспішайте.", "Перевірте свої відповіді."],
+              "practiceExercises": [],
+              "dialogues": [],
+              "test": {
+                "id": "t_en_b1_final",
+                "questions": [
+                  { "question": "Яка допоміжна форма використовується з he/she?", "options": ["have", "has", "had", "did"], "correctAnswer": "has" },
+                  { "question": "Яке речення є Passive Voice?", "options": ["Anna wrote a book", "The book was written by Anna", "Anna is writing", "Anna writes books"], "correctAnswer": "The book was written by Anna" },
+                  { "question": "Яке слово зазвичай використовується в умовних реченнях?", "options": ["because", "if", "when", "while"], "correctAnswer": "if" },
+                  { "question": "Що означає 'job interview'?", "options": ["Відпустка", "Співбесіда", "Підвищення", "Офіс"], "correctAnswer": "Співбесіда" },
+                  { "question": "Що означає 'laptop'?", "options": ["Телефон", "Ноутбук", "Телевізор", "Планшет"], "correctAnswer": "Ноутбук" }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "de_a1": {
+      "id": "de_a1",
+      "title": "Німецька A1 - Початковий",
+      "language": "GERMAN",
+      "modules": {
+        "m1": {
+          "id": "m1_de",
+          "order": 1,
+          "title": "Рівень A1: Основи",
+          "items": {
+            "l1_de": {
+              "id": "l1_de",
+              "order": 1,
+              "type": "LESSON",
+              "title": "1. Алфавіт та Вимова",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Німецькі літери та умляути.",
+              "theory": "Німецький алфавіт схожий на латинський, але має особливі літери: Ä, Ö, Ü та ß (Eszett). Умляути змінюють вимову голосних. Дифтонги (ei, eu, au) читаються специфічно: ei як [ай], eu як [ой], au як [ау]. Німецька мова дуже логічна: як пишеться, так і читається.",
+              "vocabulary": [
+                "Alphabet - алфавіт",
+                "Buchstabe - літера",
+                "Umlaut - умляут",
+                "Aussprache - вимова",
+                "lesen - читати",
+                "schreiben - писати"
+              ],
+              "examples": [
+                "Apfel [апфель] - яблуко",
+                "Österreich [остеррайх] - Австрія",
+                "Deutsch [дойч] - німецька"
+              ],
+              "tips": [
+                "Слухайте німецькі пісні.",
+                "Повторюйте вимову умляутів.",
+                "Запам'ятовуйте слова разом з артиклями."
+              ],
+              "practiceExercises": [
+                "Напишіть німецький алфавіт.",
+                "Прочитайте 10 німецьких слів.",
+                "Знайдіть 5 слів з умляутами."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t1_de",
+                "questions": [
+                  { "question": "Як читається 'eu'?", "options": ["ай", "ой", "і"], "correctAnswer": "ой" }
+                ]
+              }
+            },
+            "l2_de": {
+              "id": "l2_de",
+              "order": 2,
+              "type": "LESSON",
+              "title": "2. Привітання та Знайомство",
+              "difficulty": "easy",
+              "estimatedTime": "20 minutes",
+              "description": "Як вітатися та знайомитися німецькою.",
+              "theory": "Hallo - універсальне привітання. Guten Morgen (до 11:00), Guten Tag (день), Guten Abend (вечір). Wie geht es Ihnen? - як справи? (formal). Tschüss - розмовне. Mein Name ist... або Ich bin... - мене звати.",
+              "vocabulary": [
+                "Hallo - привіт",
+                "Guten Morgen - доброго ранку",
+                "Guten Tag - добрий день",
+                "Guten Abend - добрий вечір",
+                "Auf Wiedersehen - до побачення",
+                "Tschüss - бувай",
+                "Wie geht es dir? - як справи?",
+                "Mein Name ist... - мене звати..."
+              ],
+              "examples": [
+                "Guten Tag, як справи?",
+                "Tschüss, до завтра!",
+                "Hallo! Mein Name ist Anna."
+              ],
+              "tips": [
+                "Практикуйте привітання з різними людьми.",
+                "Запам'ятайте різницю між формальним та неформальним.",
+                "Використовуйте фрази в повсякденному житті."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 німецьких привітань.",
+                "Складіть короткий діалог знайомства.",
+                "Розкажіть про себе німецькою."
+              ],
+              "dialogues": [
+                {
+                  "person1": "Hallo! Wie geht es dir?",
+                  "person2": "Danke, gut. Und dir?"
+                }
+              ],
+              "test": {
+                "id": "t2_de",
+                "questions": [
+                  { "question": "Як сказати 'Добрий день'?", "options": ["Guten Morgen", "Guten Tag", "Gute Nacht"], "correctAnswer": "Guten Tag" }
+                ]
+              }
+            },
+            "de_a1_final": {
+              "id": "de_a1_final",
+              "order": 3,
+              "type": "LESSON",
+              "title": "🎓 ФІНАЛЬНИЙ ІСПИТ РІВНЯ A1 (Німецька)",
+              "difficulty": "easy",
+              "estimatedTime": "40 minutes",
+              "description": "Перевірка всіх знань рівня A1 з німецької мови.",
+              "theory": "Цей тест містить питання з усіх тем, які ви вивчили на рівні A1. Він допоможе вам оцінити ваш прогрес та закріпити отримані знання. Успіху!",
+              "vocabulary": [],
+              "examples": [],
+              "tips": ["Уважно читайте питання.", "Не поспішайте.", "Перевірте свої відповіді."],
+              "practiceExercises": [],
+              "dialogues": [],
+              "test": {
+                "id": "t_de_a1_final",
+                "questions": [
+                  { "question": "Як читається 'eu'?", "options": ["ай", "ой", "і"], "correctAnswer": "ой" },
+                  { "question": "Як сказати 'Добрий день'?", "options": ["Guten Morgen", "Guten Tag", "Gute Nacht"], "correctAnswer": "Guten Tag" }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "de_a2": {
+      "id": "de_a2",
+      "title": "Німецька A2 - Середній",
+      "language": "GERMAN",
+      "modules": {
+        "m1": {
+          "id": "de_a2_m1",
+          "order": 1,
+          "title": "Modul 1: Perfekt — Минулий час",
+          "items": {
+            "l1_de": {
+              "id": "de_a2_m1_l1",
+              "order": 1,
+              "type": "LESSON",
+              "title": "1. Perfekt з haben",
+              "difficulty": "medium",
+              "estimatedTime": "25 minutes",
+              "description": "Розмовний минулий час.",
+              "theory": "Perfekt — розмовний минулий час (для більшості дієслів). Structure: haben + Partizip II. Утворення Partizip II: Слабкі дієслова: ge- + корінь + -t. Сильні дієслова (неправильні) — треба вивчати! Partizip II завжди стоїть в кінці речення!",
+              "vocabulary": [
+                "haben - мати",
+                "gespielt - грав",
+                "gelesen - читав",
+                "gesehen - бачив",
+                "gefahren - їздив"
+              ],
+              "examples": [
+                "Ich habe gestern Tennis gespielt.",
+                "Sie hat das Buch gelesen.",
+                "Wir haben Pizza gegessen."
+              ],
+              "tips": [
+                "Запам'ятайте Partizip II неправильних дієслів.",
+                "Практикуйте речення з Perfekt.",
+                "Звертайте увагу на порядок слів."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень в Perfekt.",
+                "Перетворіть речення в Perfekt.",
+                "Складіть 3 питання в Perfekt."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t1_de_a2",
+                "questions": [
+                  { "question": "Partizip II від 'spielen'?", "options": ["gespielen", "gespielt", "gespelen", "spielte"], "correctAnswer": "gespielt" }
+                ]
+              }
+            },
+            "l2_de": {
+              "id": "de_a2_m1_l2",
+              "order": 2,
+              "type": "LESSON",
+              "title": "2. Perfekt з sein",
+              "difficulty": "medium",
+              "estimatedTime": "25 minutes",
+              "description": "Минулий час для руху та зміни стану.",
+              "theory": "Деякі дієслова утворюють Perfekt з sein (а не haben)! Правило: sein + Partizip II для: 1. Дієслів руху: gehen, fahren, kommen, fliegen. 2. Дієслів зміни стану: aufwachen, einschlafen, aufstehen. 3. Sein та bleiben. Трозільні дієслова з Partizip II: aufstehen → aufgestanden.",
+              "vocabulary": [
+                "sein - бути",
+                "gefahren - їздив",
+                "gegangen - йшов",
+                "aufgestanden - встав",
+                "angekommen - прибув"
+              ],
+              "examples": [
+                "Ich bin nach Berlin gefahren.",
+                "Sie ist früh aufgestanden.",
+                "Wir sind ins Kino gegangen."
+              ],
+              "tips": [
+                "Запам'ятайте дієслова, які використовуються з 'sein'.",
+                "Практикуйте речення з 'sein' в Perfekt.",
+                "Звертайте увагу на префікси дієслів."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень з Perfekt (sein).",
+                "Перетворіть речення в Perfekt (sein).",
+                "Складіть 3 питання в Perfekt (sein)."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t2_de_a2",
+                "questions": [
+                  { "question": "Яке допоміжне для 'gehen'?", "options": ["haben", "sein", "werden"], "correctAnswer": "sein" }
+                ]
+              }
+            },
+            "de_a2_final": {
+              "id": "de_a2_final",
+              "order": 3,
+              "type": "LESSON",
+              "title": "🎓 ФІНАЛЬНИЙ ІСПИТ РІВНЯ A2 (Німецька)",
+              "difficulty": "medium",
+              "estimatedTime": "45 minutes",
+              "description": "Перевірка всіх знань рівня A2 з німецької мови.",
+              "theory": "Цей тест містить питання з усіх тем, які ви вивчили на рівні A2. Він допоможе вам оцінити ваш прогрес та закріпити отримані знання. Успіху!",
+              "vocabulary": [],
+              "examples": [],
+              "tips": ["Уважно читайте питання.", "Не поспішайте.", "Перевірте свої відповіді."],
+              "practiceExercises": [],
+              "dialogues": [],
+              "test": {
+                "id": "t_de_a2_final",
+                "questions": [
+                  { "question": "Partizip II від 'spielen'?", "options": ["gespielen", "gespielt", "gespelen", "spielte"], "correctAnswer": "gespielt" },
+                  { "question": "Яке допоміжне для 'gehen'?", "options": ["haben", "sein", "werden"], "correctAnswer": "sein" }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "de_b1": {
+      "id": "de_b1",
+      "title": "Німецька B1 - Просунутий",
+      "language": "GERMAN",
+      "modules": {
+        "m1": {
+          "id": "de_b1_m1",
+          "order": 1,
+          "title": "Modul 1: Konjunktiv II — Умовний спосіб",
+          "items": {
+            "l1_de": {
+              "id": "de_b1_m1_l1",
+              "order": 1,
+              "type": "LESSON",
+              "title": "1. Konjunktiv II — Утворення",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Умовний спосіб для ввічливості та нереальних умов.",
+              "theory": "Konjunktiv II вживається для: 1. Ввічливих прохань. 2. Нереальних умов і бажань. 3. Порад і рекомендацій. Утворення: Regelmäßige Verben: Präteritum + Umlaut + е-Endungen. Unregelmäßige Verben (найважливіші!): sein → wäre, haben → hätte, können → könnte.",
+              "vocabulary": [
+                "wäre - був би",
+                "hätte - мав би",
+                "könnte - міг би",
+                "würde - зробив би",
+                "gern - охоче"
+              ],
+              "examples": [
+                "Ich wäre gern reich.",
+                "Hätten Sie einen Moment Zeit?",
+                "Könnten Sie mir helfen?"
+              ],
+              "tips": [
+                "Запам'ятайте форми 'sein' та 'haben' в Konjunktiv II.",
+                "Практикуйте ввічливі прохання.",
+                "Використовуйте 'würde' для більшості дієслів."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень з Konjunktiv II.",
+                "Складіть 3 ввічливі прохання.",
+                "Перетворіть речення в Konjunktiv II."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t1_de_b1",
+                "questions": [
+                  { "question": "Konjunktiv II від 'sein' для 'ich'?", "options": ["bin", "wäre", "war", "sei"], "correctAnswer": "wäre" }
+                ]
+              }
+            },
+            "l2_de": {
+              "id": "de_b1_m1_l2",
+              "order": 2,
+              "type": "LESSON",
+              "title": "2. Konjunktiv II — Використання",
+              "difficulty": "hard",
+              "estimatedTime": "30 minutes",
+              "description": "Практичне застосування умовного способу.",
+              "theory": "Konjunktiv II використовується для: 1. Ввічливих прохань (Könnten Sie...). 2. Нереальних умов (Wenn ich mehr Geld hätte, würde ich reisen). 3. Побажань (Ich wünschte, ich könnte fliegen). 4. Порад (An deiner Stelle würde ich...).",
+              "vocabulary": [
+                "würde - зробив би",
+                "könnten - могли б",
+                "hätten - мали б",
+                "wünschte - бажав би",
+                "sollte - мав би"
+              ],
+              "examples": [
+                "Könnten Sie bitte lauter sprechen?",
+                "Wenn ich mehr Geld hätte, würde ich reisen.",
+                "Ich wünschte, ich könnte fliegen."
+              ],
+              "tips": [
+                "Розрізняйте ввічливі прохання та нереальні умови.",
+                "Практикуйте побажання.",
+                "Використовуйте 'würde' для більшості дієслів."
+              ],
+              "practiceExercises": [
+                "Напишіть 5 речень з нереальними умовами.",
+                "Складіть 3 побажання.",
+                "Перетворіть речення в Konjunktiv II."
+              ],
+              "dialogues": [],
+              "test": {
+                "id": "t2_de_b1",
+                "questions": [
+                  { "question": "Ввічливе прохання про допомогу?", "options": ["Helfen Sie mir!", "Könnten Sie mir helfen?", "Sie helfen mir.", "Ich will Hilfe."], "correctAnswer": "Könnten Sie mir helfen?" }
+                ]
+              }
+            },
+            "de_b1_final": {
+              "id": "de_b1_final",
+              "order": 3,
+              "type": "LESSON",
+              "title": "🎓 ФІНАЛЬНИЙ ІСПИТ РІВНЯ B1 (Німецька)",
+              "difficulty": "hard",
+              "estimatedTime": "60 minutes",
+              "description": "Перевірка всіх знань рівня B1 з німецької мови.",
+              "theory": "Цей тест містить питання з усіх тем, які ви вивчили на рівні B1. Він допоможе вам оцінити ваш прогрес та закріпити отримані знання. Успіху!",
+              "vocabulary": [],
+              "examples": [],
+              "tips": ["Уважно читайте питання.", "Не поспішайте.", "Перевірте свої відповіді."],
+              "practiceExercises": [],
+              "dialogues": [],
+              "test": {
+                "id": "t_de_b1_final",
+                "questions": [
+                  { "question": "Konjunktiv II від 'sein' для 'ich'?", "options": ["bin", "wäre", "war", "sei"], "correctAnswer": "wäre" },
+                  { "question": "Пасив Präsens від 'lesen' (він читається)?", "options": ["Das Buch liest", "Das Buch wird gelesen", "Das Buch ist gelesen", "Das Buch wurde gelesen"], "correctAnswer": "Das Buch wird gelesen" },
+                  { "question": "Правильний відносний займенник: 'Der Mann, ___ ich sehe, ist mein Chef.' (Akk.)", "options": ["der", "dem", "den", "dessen"], "correctAnswer": "den" },
+                  { "question": "Непряма мова: 'Ich bin krank.' → Er sagt, er ___ krank.", "options": ["ist", "sei", "war", "wäre"], "correctAnswer": "sei" },
+                  { "question": "Як сказати 'На мою думку...' по-німецьки?", "options": ["Ich glaube, Sie...", "Meiner Meinung nach...", "Das stimmt, dass...", "Ich bin sicher..."], "correctAnswer": "Meiner Meinung nach..." }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
